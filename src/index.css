@@ -1,0 +1,22 @@
+.film-affiche {
+  height: 250px;
+  width: 100%;
+  object-fit: cover;
+  background-color: #e9ecef;
+}
+
+.btn-supprimer {
+  background-color: #d6336c;
+  border-color: #d6336c;
+  color: #fff;
+}
+
+.btn-supprimer:hover {
+  background-color: #b02a5b;
+  border-color: #b02a5b;
+  color: #fff;
+}
+
+body {
+  background-color: #f8f9fa;
+}
